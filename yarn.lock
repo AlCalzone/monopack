@@ -12,7 +12,7 @@ __metadata:
     "@alcalzone/pak": "npm:^0.12.0"
     "@alcalzone/release-script": "npm:^5.2.1"
     "@eslint/js": "npm:^10.0.1"
-    "@tsconfig/node20": "npm:^20.1.11"
+    "@tsconfig/node22": "npm:^22.0.0"
     "@types/node": "npm:^20.19.33"
     eslint: "npm:^10.0.2"
     eslint-config-prettier: "npm:^10.1.8"
@@ -263,10 +263,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tsconfig/node20@npm:^20.1.11":
-  version: 20.1.11
-  resolution: "@tsconfig/node20@npm:20.1.11"
-  checksum: 10/6dedc3a305207cce168229a5737a981144068afdc097b1a5c03385f910e6da2ca4f3dfdda0b6d1fed2c196c3d533f48d1ec3ef3fdfdc99a53f9e3ff87af3798d
+"@tsconfig/node22@npm:^22.0.0":
+  version: 22.0.7
+  resolution: "@tsconfig/node22@npm:22.0.7"
+  checksum: 10/735211abc18d7de76e7363304b4708b859dcb068a8f4e17a9e300922c65e0b63d72c04033e8f185cbb34816679d466609a3ead65e971cbebc031fe11be9227e7
   languageName: node
   linkType: hard
 
